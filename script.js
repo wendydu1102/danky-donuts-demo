@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHomeCarousel();
   initReviewsCarousel();
   initMenuModal();
+  initHamburgerMenu();
 });
 
 /* ─── MARQUEE BANNER ─── */
@@ -104,7 +105,33 @@ function initReviewsCarousel() {
   });
 }
 
-/* ─── MENU DONUT MODAL ─── */
+/* ─── HAMBURGER MENU ─── */
+function initHamburgerMenu() {
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('nav-links');
+  if (!hamburger || !navLinks) return;
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navLinks.classList.toggle('active');
+  });
+
+  // Close menu when clicking a link
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('active');
+      navLinks.classList.remove('active');
+    });
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!hamburger.contains(e.target) && !navLinks.contains(e.target)) {
+      hamburger.classList.remove('active');
+      navLinks.classList.remove('active');
+    }
+  });
+}
 const DONUT_DATA = {
   'churro-swirl': {
     name: 'CHURRO SWIRL',

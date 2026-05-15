@@ -55,6 +55,33 @@ body { font-family: var(--font-main); background: var(--cream); color: var(--nav
   transform: translateY(-1px);
 }
 
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0.5rem;
+}
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: var(--navy-dark);
+  margin: 3px 0;
+  transition: var(--transition);
+  border-radius: 2px;
+}
+.hamburger.active .bar:nth-child(1) {
+  transform: rotate(-45deg) translate(-5px, 6px);
+}
+.hamburger.active .bar:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active .bar:nth-child(3) {
+  transform: rotate(45deg) translate(-5px, -6px);
+}
+
 /* ===========================
    HERO
 =========================== */
@@ -571,7 +598,7 @@ body { font-family: var(--font-main); background: var(--cream); color: var(--nav
   width: clamp(200px, 25vw, 320px);
   height: clamp(200px, 25vw, 320px);
   object-fit: contain;
-  drop-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.15));
   position: relative;
   z-index: 5;
 }
@@ -698,7 +725,76 @@ body { font-family: var(--font-main); background: var(--cream); color: var(--nav
   .review-card { width: 90%; margin-right: 0; }
   .review-donut-layer { position: static; transform: none; margin-top: 1.5rem; }
   .review-layout { flex-direction: column; }
+  .navbar { padding: 0.35rem 1rem; }
+  .nav-container { max-width: none; }
+  .welcome-heading { font-size: 2.5rem; }
+  .catering-heading { font-size: 2.2rem; }
+  .story-heading { font-size: 2.2rem; }
+  .owner-stack { width: 400px; height: 400px; }
+  .owner-top { width: 250px; height: 350px; }
+  .baby-img { max-width: 400px; }
+  .review-donut-img { width: 400px; height: 280px; }
+  .popup-star-wrap { width: 350px; height: 350px; }
+  .popup-donut-img { width: 250px; height: 250px; }
+  .donut-popup-info { min-width: 350px; max-width: 450px; padding: 3rem 2rem; }
 }
+
+@media (max-width: 768px) {
+  .section-welcome, .section-catering, .section-our-story, .section-reviews { padding: 2rem 1.5rem; }
+  .welcome-heading { font-size: 2rem; }
+  .catering-heading { font-size: 1.8rem; }
+  .story-heading { font-size: 1.8rem; }
+  .welcome-body, .catering-body, .story-body { font-size: 1rem; }
+  .owner-stack { width: 350px; height: 350px; }
+  .owner-top { width: 220px; height: 300px; }
+  .baby-img { max-width: 350px; }
+  .review-donut-img { width: 350px; height: 245px; }
+  .popup-star-wrap { width: 300px; height: 300px; }
+  .popup-donut-img { width: 200px; height: 200px; }
+  .donut-popup-info { min-width: 300px; max-width: 400px; padding: 2.5rem 1.5rem; }
+  .menu-donuts-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+  .donut-img { width: clamp(150px, 30vw, 250px); height: clamp(150px, 30vw, 250px); }
+  .menu-title { font-size: clamp(1.5rem, 4vw, 3rem); }
+  .carousel-btn { width: 36px; height: 36px; font-size: 1.2rem; }
+  .prev-btn { left: 1rem; }
+  .next-btn { right: 1rem; }
+  .center-item img { width: 280px; height: 215px; }
+  .left-item img, .right-item img { width: 200px; height: 165px; }
+  .footer-inner { grid-template-columns: 1fr; gap: 1.5rem; text-align: center; }
+  .footer-hours, .footer-connect { text-align: center; }
+  .hamburger { display: flex; }
+  .nav-links {
+    position: fixed;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 0;
+    overflow: hidden;
+    flex-direction: column;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid rgba(0,0,0,0.07);
+    transition: height 0.3s ease;
+    z-index: 999;
+  }
+  .nav-links.active {
+    height: auto;
+    padding: 1rem 0;
+  }
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+    margin: 0.5rem 0;
+  }
+  .nav-links a {
+    display: block;
+    padding: 0.75rem 1rem;
+    font-size: 1.1rem;
+  }
+}
+
 @media (max-width: 600px) {
   .nav-links { gap: 0.8rem; }
   .nav-links a { font-size: 0.8rem; }
@@ -707,4 +803,65 @@ body { font-family: var(--font-main); background: var(--cream); color: var(--nav
   .menu-donuts-grid { grid-template-columns: repeat(2, 1fr); }
   .center-item img { width: 260px; height: 200px; }
   .left-item img, .right-item img { width: 180px; height: 150px; }
+  .section-welcome, .section-catering, .section-our-story, .section-reviews { padding: 2rem 1rem; }
+  .welcome-body, .catering-body, .story-body { font-size: 0.95rem; line-height: 1.6; }
+  .owner-stack { width: 300px; height: 300px; }
+  .owner-top { width: 180px; height: 250px; }
+  .baby-img { max-width: 300px; }
+  .review-donut-img { width: 300px; height: 210px; }
+  .popup-star-wrap { width: 250px; height: 250px; }
+  .popup-donut-img { width: 180px; height: 180px; }
+  .donut-popup-info { min-width: 280px; max-width: 350px; padding: 2rem 1.5rem; }
+  .popup-name { font-size: 2rem; }
+  .popup-description { font-size: 1.1rem; }
+  .menu-title { font-size: clamp(1.2rem, 4vw, 2.5rem); }
+  .donut-label { font-size: clamp(0.8rem, 1.5vw, 1.2rem); }
+  .menu-footnote { font-size: 1rem; }
+  .footer-hours strong, .footer-connect strong { font-size: 1.1rem; }
+  .footer-hours span { font-size: 0.9rem; }
+  .footer-hours em { font-size: 0.8rem; }
+  .site-footer { padding: 1rem; }
+  .order-banner-btn { padding: 0.5rem 1.5rem; font-size: 0.9rem; }
+  .banner-text { font-size: 0.9rem; }
+}
+
+@media (max-width: 480px) {
+  .navbar { padding: 0.25rem 0.5rem; }
+  .logo-img { height: 45px; }
+  .nav-links { gap: 0.5rem; }
+  .nav-links a { font-size: 0.75rem; padding: 0.5rem; }
+  .btn-catering { padding: 0.4rem 1rem; font-size: 0.9rem; }
+  .welcome-heading { font-size: 1.5rem; }
+  .catering-heading { font-size: 1.5rem; }
+  .story-heading { font-size: 1.5rem; }
+  .welcome-body, .catering-body, .story-body { font-size: 0.9rem; }
+  .owner-stack { width: 250px; height: 250px; }
+  .owner-top { width: 150px; height: 200px; }
+  .baby-img { max-width: 250px; }
+  .review-donut-img { width: 250px; height: 175px; }
+  .popup-star-wrap { width: 200px; height: 200px; }
+  .popup-donut-img { width: 150px; height: 150px; }
+  .donut-popup-info { min-width: 250px; max-width: 300px; padding: 1.5rem 1rem; }
+  .popup-name { font-size: 1.8rem; }
+  .popup-description { font-size: 1rem; }
+  .menu-donuts-grid { grid-template-columns: 1fr; gap: 0.5rem; }
+  .donut-img { width: clamp(120px, 40vw, 200px); height: clamp(120px, 40vw, 200px); }
+  .menu-title { font-size: clamp(1rem, 5vw, 2rem); }
+  .donut-label { font-size: clamp(0.7rem, 2vw, 1rem); }
+  .menu-footnote { font-size: 0.9rem; }
+  .carousel-btn { width: 32px; height: 32px; font-size: 1rem; }
+  .prev-btn { left: 0.5rem; }
+  .next-btn { right: 0.5rem; }
+  .center-item img { width: 220px; height: 170px; }
+  .left-item img, .right-item img { width: 150px; height: 125px; }
+  .footer-inner { gap: 1rem; }
+  .footer-nav-col a { font-size: 1.1rem; }
+  .footer-hours strong, .footer-connect strong { font-size: 1rem; }
+  .footer-hours span { font-size: 0.85rem; }
+  .footer-hours em { font-size: 0.75rem; }
+  .site-footer { padding: 0.75rem 0.5rem; }
+  .order-banner-btn { padding: 0.4rem 1.2rem; font-size: 0.8rem; }
+  .banner-text { font-size: 0.8rem; }
+  .section-hero { line-height: 0; }
+  .hero-image { width: 100%; height: auto; }
 }
