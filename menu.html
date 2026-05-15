@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – Danky Donuts</title>
+  <meta name="description" content="Browse all Danky Donuts flavors – Churro Swirl, Chocolate, Fruity Pebz, and more. All offered as regular and mini donuts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="logo.png" alt="Danky Donuts" class="logo-img" />
+        </a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="https://www.ezcater.com/" target="_blank" class="btn-catering">CATERING</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- MENU SECTION -->
+  <section class="section-menu">
+    <div class="menu-box-container">
+      <img src="menu-assets/menu-box.png" alt="Danky Donuts Box" class="menu-box-bg" />
+      
+      <!-- Doodles moved to grid items -->
+
+      <div class="menu-content">
+        <h1 class="menu-title">OUR FLAVORS</h1>
+
+        <div class="menu-donuts-grid">
+          <!-- Row 1 -->
+          <div class="menu-donut-item" data-id="churro-swirl">
+            <span class="donut-label">CHURRO SWIRL</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/CHURRO SWIRL.png" alt="Churro Swirl" class="donut-img" />
+            </div>
+          </div>
+          <div class="menu-donut-item" data-id="chocolate">
+            <span class="donut-label">CHOCOLATE</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/CHOCOLATE.png" alt="Chocolate" class="donut-img" />
+              <img src="pink-doodles-assets/menu/heart.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; top: -5px; left: -15px; width: 35px;" />
+            </div>
+          </div>
+          <div class="menu-donut-item" data-id="vanilla-glaze">
+            <span class="donut-label">VANILLA GLAZE</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/VANILLA GLAZE.png" alt="Vanilla Glaze" class="donut-img" />
+              <img src="pink-doodles-assets/menu/longer thin sparkle.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; top: 15px; right: -25px; width: 45px;" />
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="menu-donut-item" data-id="tootsie-roll">
+            <span class="donut-label">TOOTSIE ROLL</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/TOOTSIE ROLL.png" alt="Tootsie Roll" class="donut-img" />
+            </div>
+          </div>
+          <div class="menu-donut-item" data-id="cookies-n-creme">
+            <span class="donut-label">COOKIES N' CREME</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/COOKIES N' CREME.png" alt="Cookies N' Creme" class="donut-img" />
+              <img src="pink-doodles-assets/menu/star5.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; bottom: 0; right: -20px; width: 45px;" />
+            </div>
+          </div>
+          <div class="menu-donut-item" data-id="mixed-berry">
+            <span class="donut-label">MIXED BERRY</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/MIXED BERRY.png" alt="Mixed Berry" class="donut-img" />
+              <img src="pink-doodles-assets/menu/star5.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; bottom: -15px; left: -10px; width: 40px;" />
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="menu-donut-item" data-id="fruity-pebz">
+            <span class="donut-label">FRUITY PEBZ</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/FRUITY PEBZ.png" alt="Fruity Pebz" class="donut-img" />
+              <img src="pink-doodles-assets/menu/snowflake star.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; top: 10px; right: -30px; width: 35px;" />
+            </div>
+          </div>
+          <div class="menu-donut-item" data-id="vanilla-wafer">
+            <span class="donut-label">VANILLA WAFER</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/VANILLA WAFER.png" alt="Vanilla Wafer" class="donut-img" />
+              <img src="pink-doodles-assets/menu/star5.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; bottom: -20px; right: -15px; width: 45px;" />
+            </div>
+          </div>
+          <div class="menu-donut-item" data-id="choc-chips-nuts">
+            <span class="donut-label">CHOCOLATE CHIPS N' NUTS</span>
+            <div style="position: relative; display: inline-block;">
+              <img src="menu-assets/CHOCOLATE CHIPS N' NUTS.png" alt="Chocolate Chips N' Nuts" class="donut-img" />
+              <img src="pink-doodles-assets/menu/coil.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; bottom: -10px; right: -35px; width: 35px;" />
+              <img src="pink-doodles-assets/menu/Our Dankiest.png" alt="" aria-hidden="true" class="doodle-img" style="position: absolute; z-index: 0; bottom: 0; right: 0; width: 150px; transform: translate(30%, 30%);" />
+            </div>
+          </div>
+        </div>
+
+        <p class="menu-footnote">*all flavors offered as regular and mini donuts</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONUT POPUP MODAL -->
+  <div class="donut-modal-overlay" id="donut-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="popup-name">
+    <div class="donut-modal-backdrop">
+      <!-- Background blurred menu box -->
+      <img src="menu-assets/menu-box.png" alt="" class="modal-bg-img" aria-hidden="true" />
+    </div>
+    <div class="donut-modal-inner">
+      <!-- Star doodle + donut image on left -->
+      <div class="popup-left">
+        <div class="popup-star-wrap">
+          <!-- Pink hand-drawn star from Figma: bam.png -->
+          <img src="pink-doodles-assets/menu/bam.png" alt="" class="popup-star-img" aria-hidden="true" />
+          <img src="" alt="" class="popup-donut-img" id="popup-donut-img" />
+        </div>
+      </div>
+      <!-- Info card on right -->
+      <div class="donut-popup-info">
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close">✕</button>
+        <h2 class="popup-name" id="popup-name"></h2>
+        <p class="popup-description" id="popup-description"></p>
+        <div class="popup-allergens" id="popup-allergens"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" style="display: flex; flex-direction: column; align-items: center; text-decoration: none;">
+          <img src="logo.png" alt="Danky Donuts" class="footer-logo-img" />
+        </a>
+      </div>
+      <div class="footer-nav-col">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-divider-v"></div>
+      <div class="footer-hours">
+        <strong>MON – FRI</strong>
+        <span>Times Vary</span>
+        <em>Check Instagram for Live Locations</em>
+      </div>
+      <div class="footer-connect">
+        <strong>Connect with us</strong>
+        <div class="footer-icons">
+          <a href="tel:8582411038" class="footer-icon" aria-label="Phone">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15z"/></svg>
+          </a>
+          <a href="mailto:info@dankydonuts.com" class="footer-icon" aria-label="Email">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://www.instagram.com/dankydonuts/" target="_blank" class="footer-icon" aria-label="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

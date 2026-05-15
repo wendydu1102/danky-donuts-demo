@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us – Danky Donuts</title>
+  <meta name="description" content="Learn about Ray and the Danky Donuts story – San Diego's favorite artisan donut food truck.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <a href="index.html" class="logo-link">
+          <img src="logo.png" alt="Danky Donuts" class="logo-img" />
+        </a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="https://www.ezcater.com/" target="_blank" class="btn-catering">CATERING</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ABOUT HERO -->
+  <section class="section-hero">
+    <img src="about-assets/aboutpage0.png" alt="About Danky Donuts – Who Are We" class="hero-image" />
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="section-our-story">
+
+    <!-- Row 1: Text left, owner image right -->
+    <div class="story-row story-row-1" style="align-items: center;">
+      <div class="story-text-col" style="position: relative;">
+        <h2 class="story-heading">Our Story</h2>
+        <p class="story-body">
+          Hey, I'm <strong>Ray!</strong> I started Danky Donuts, the premier food truck
+          experience in <strong>San Diego, CA</strong>. We serve up a delightful array
+          of artisanal donuts crafted with love and the finest
+          ingredients. Our menu features an exciting variety of flavors
+          and toppings, ensuring there's a perfect treat for every
+          palate, with a simple goal to make artisanal donuts and share
+          them with my community.
+        </p>
+        <img src="pink-doodles-assets/about/row of donuts.svg" alt="" style="position: absolute; top: 0; right: -60px; width: 60px;" aria-hidden="true" />
+      </div>
+
+      <div class="story-image-col" style="position: relative;">
+        <!-- Owner image -->
+        <div class="owner-stack">
+          <img src="about-assets/aboutpage-owner-top-layer.png" alt="Ray – Danky Donuts Owner" class="owner-top" style="width: 100%; height: 100%; border-radius: 35px; object-fit: cover; object-position: top center;" />
+        </div>
+        <!-- Small doodle bottom-right of image -->
+        <img src="pink-doodles-assets/home/single donut.svg" alt="" class="doodle doodle-story-br" aria-hidden="true" style="position: absolute; bottom: 10px; right: -60px; width: 90px;" />
+      </div>
+    </div>
+
+    <!-- Row 2: Baby+donuts image left, More Than Donuts text right -->
+    <div class="story-row story-row-2" style="align-items: center;">
+      <div class="more-than-image-col" style="position: relative;">
+        <div class="owner-stack-bottom">
+          <img src="about-assets/Untitled design (15) 1.png" alt="Danky Donuts community" class="baby-img" style="border-radius: 35px; width: 100%; height: auto; object-fit: cover;" />
+        </div>
+        <img src="pink-doodles-assets/about/two stars2.svg" alt="" aria-hidden="true" style="position: absolute; bottom: -50px; left: 15%; width: 80px; z-index: 10;" />
+      </div>
+      <div class="more-than-text-col" style="position: relative;">
+        <h2 class="more-than-heading">More Than <span class="text-orange">Donuts</span> <img src="pink-doodles-assets/about/sparkle.svg" alt="" style="width: 80px; margin-left: 10px;" /></h2>
+        <p class="more-than-body">
+          At Danky Donuts, we pride ourselves on our commitment to
+          quality, creativity, and customer satisfaction, making every visit a
+          memorable one. Whether you're a local or just passing through,
+          our vibrant food truck is a must-visit destination for donut
+          enthusiasts of all ages. Come and taste the difference at Danky
+          Donuts, where every bite is a little piece of heaven.
+        </p>
+      </div>
+    </div>
+
+    <!-- Doodles scattered per Figma -->
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section class="section-reviews">
+    <div class="reviews-wrapper">
+      <!-- Left arrow -->
+      <button class="carousel-btn prev-btn" id="review-prev-btn" aria-label="Previous review">&#8249;</button>
+
+      <!-- Review card (on top) + donut image (bottom layer behind) -->
+      <div class="review-layout">
+        <img src="about-assets/aboutpage-review-bottom-layer.png" alt="Delicious Danky Donuts" class="review-donut-img" />
+        
+        <div class="review-card" id="review-card">
+          <div class="review-stars" style="display: flex; gap: 5px; margin-bottom: 1rem;">
+            <img src="pink-doodles-assets/about/Single Star.svg" alt="Star" style="width: 35px;" />
+            <img src="pink-doodles-assets/about/Single Star.svg" alt="Star" style="width: 35px;" />
+            <img src="pink-doodles-assets/about/Single Star.svg" alt="Star" style="width: 35px;" />
+            <img src="pink-doodles-assets/about/Single Star.svg" alt="Star" style="width: 35px;" />
+            <img src="pink-doodles-assets/about/Single Star.svg" alt="Star" style="width: 35px;" />
+          </div>
+          <p class="review-text" id="review-text">
+            concept is genius and simple. Great donuts nice and fluffy
+            tossed in a glaze of your choice. The owner is a native so i had
+            to support, very down to earth and humble dude. The trailer is
+            currently Mobil at a couple farmers markets and street fairs and
+            many other local venues around town.
+          </p>
+          <p class="review-author" id="review-author"><strong>Ro N.</strong></p>
+        </div>
+      </div>
+
+      <!-- Right arrow -->
+      <button class="carousel-btn next-btn" id="review-next-btn" aria-label="Next review">&#8250;</button>
+    </div>
+
+    <a href="https://www.yelp.com/biz/danky-donuts-san-diego" target="_blank" class="yelp-btn">Review us on Yelp!</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" style="display: flex; flex-direction: column; align-items: center; text-decoration: none;">
+          <img src="logo.png" alt="Danky Donuts" class="footer-logo-img" />
+        </a>
+      </div>
+      <div class="footer-nav-col">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About Us</a>
+      </div>
+      <div class="footer-divider-v"></div>
+      <div class="footer-hours">
+        <strong>MON – FRI</strong>
+        <span>Times Vary</span>
+        <em>Check Instagram for Live Locations</em>
+      </div>
+      <div class="footer-connect">
+        <strong>Connect with us</strong>
+        <div class="footer-icons">
+          <a href="tel:8582411038" class="footer-icon" aria-label="Phone">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15z"/></svg>
+          </a>
+          <a href="mailto:info@dankydonuts.com" class="footer-icon" aria-label="Email">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://www.instagram.com/dankydonuts/" target="_blank" class="footer-icon" aria-label="Instagram">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
